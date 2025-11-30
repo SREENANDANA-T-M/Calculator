@@ -1,0 +1,76 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+body{
+    height: 100vh;
+    width:100%;
+    background: linear-gradient(#2196f3,#e91e63);
+}
+.bubbles
+{
+    z-index: 0;
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+}
+.bubbles span{
+    height: 50px;
+    width: 50px;
+    background: rgb(255,255,255,0.1);
+    box-shadow: 0 20px 40px(0,0,0,0.15);
+    backdrop-filter: blur(5px);
+    animation: move 10s linear infinite;
+}
+@keyframes move{
+    100%{
+        transform: translateY(-90vh);
+    }
+}
+.bubbles span.one{ animation-delay: 2.2s; }
+.bubbles span.two{ animation-delay: 7s; }
+.bubbles span.three{ animation-delay: 4.9s; }
+.bubbles span.four{ animation-delay: 1.4s; }
+.bubbles span.five{ animation-delay: 6s; }
+.bubbles span.six{ animation-delay: 0.3s; }
+.bubbles span.seven{ animation-delay: 3s; }
+
+.calc-box{
+    width: 360px;
+    padding: 15px;
+    border-radius: 12px;
+    backdrop-filter: blur(5px);
+    background: rgb(255,255,255,0.1);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    border-top: 1px solid rgba(255,255,255,0.5);
+    border-left: 1px solid rgba(255,255,255,0.5);
+    position: relative;
+    z-index: 10;
+}
+.calc-box button {
+    backdrop-filter: blur(8px);
+    background: rgba(255, 255, 255, 0.15) !important;
+    border: 1px solid rgba(255, 255, 255, 0.4) !important;
+    color: #fff !important;
+    width: 60px;
+    height: 60px;
+    font-weight: 600;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+
+.calc-box button:hover {
+    background: rgba(255, 255, 255, 0.25) !important;
+    transform: scale(1.05);
+}
+
+
+.calc-box .btn-danger { background: rgba(255, 0, 0, 0.35) !important; }
+.calc-box .btn-warning { background: rgba(255, 193, 7, 0.35) !important; color: #000 !important; }
+.calc-box .btn-success { background: rgba(40,167,69,0.35) !important; }
+
